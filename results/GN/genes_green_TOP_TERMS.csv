@@ -1,0 +1,6 @@
+"term_name","source","p_value"
+"Metabolic pathways","KEGG",1.91509921345659e-21
+"small molecule metabolic process","GO:BP",4.74925991214077e-21
+"carboxylic acid metabolic process","GO:BP",3.61442641669519e-19
+"oxoacid metabolic process","GO:BP",6.99834835099933e-19
+"organic acid metabolic process","GO:BP",8.35533846252097e-19

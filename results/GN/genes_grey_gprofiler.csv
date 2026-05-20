@@ -1,0 +1,8 @@
+"query","significant","p_value","term_size","query_size","intersection_size","precision","recall","term_id","source","term_name","effective_domain_size","source_order","parents"
+"query_1",TRUE,0.00596659361744181,362,8,4,0.5,0.0110497237569061,"GO:0006066","GO:BP","alcohol metabolic process",21026,1929,"GO:0044281"
+"query_1",TRUE,0.0456310436447372,2095,8,5,0.625,0.00238663484486874,"GO:0005783","GO:CC","endoplasmic reticulum",22149,335,"GO:0005737;GO:0012505;GO:0043231"
+"query_1",TRUE,0.0363745039088213,64,8,2,0.25,0.03125,"GO:0016811","GO:MF","hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amides",20246,2935,"GO:0016810"
+"query_1",TRUE,0.0455897655236278,68,6,2,0.333333333333333,0.0294117647058824,"KEGG:00830","KEGG","Retinol metabolism",8484,127,"KEGG:00000"
+"query_1",TRUE,0.048495264451824,1537,6,5,0.833333333333333,0.00325309043591412,"KEGG:01100","KEGG","Metabolic pathways",8484,181,"KEGG:00000"
+"query_1",TRUE,0.00233237929230193,215,8,4,0.5,0.0186046511627907,"REAC:R-HSA-211859","REAC","Biological oxidations",11004,229,"REAC:R-HSA-1430728"
+"query_1",TRUE,0.00450176459754575,15,6,2,0.333333333333333,0.133333333333333,"WP:WP206","WP","Fatty acid omega oxidation",8752,80,"WP:000000"

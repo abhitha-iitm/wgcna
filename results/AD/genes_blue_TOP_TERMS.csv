@@ -1,0 +1,6 @@
+"term_name","source","p_value"
+"Metabolic pathways","KEGG",4.01772229838874e-113
+"small molecule metabolic process","GO:BP",7.4591284322703e-80
+"organophosphate metabolic process","GO:BP",3.64894656110774e-70
+"catalytic activity","GO:MF",1.30271001711121e-69
+"Metabolism","REAC",6.53991806811023e-69

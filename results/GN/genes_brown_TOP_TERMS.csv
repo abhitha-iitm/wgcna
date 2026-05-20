@@ -1,0 +1,6 @@
+"term_name","source","p_value"
+"small molecule metabolic process","GO:BP",2.60539294242527e-30
+"Metabolic pathways","KEGG",1.70376026723268e-28
+"catalytic activity","GO:MF",4.63315984880852e-22
+"lipid metabolic process","GO:BP",1.82370873941411e-17
+"Metabolism","REAC",1.39612642861734e-16

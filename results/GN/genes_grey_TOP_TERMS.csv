@@ -1,0 +1,6 @@
+"term_name","source","p_value"
+"Biological oxidations","REAC",0.00233237929230193
+"Fatty acid omega oxidation","WP",0.00450176459754575
+"alcohol metabolic process","GO:BP",0.00596659361744181
+"hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amides","GO:MF",0.0363745039088213
+"Retinol metabolism","KEGG",0.0455897655236278
